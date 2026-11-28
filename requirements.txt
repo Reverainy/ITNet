@@ -1,0 +1,4 @@
+--extra-index-url https://download.pytorch.org/whl/cu117
+numpy==1.26.2
+torch==1.13.0+cu117
+cryptography==41.0.7
