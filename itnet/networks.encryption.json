@@ -1,0 +1,5 @@
+{
+  "algorithm": "AES-256-GCM",
+  "format": "12-byte nonce, then ciphertext and authentication tag",
+  "source_sha256": "eb6369eb50de495a69796dbc6295f7ff5013815b2b89848b387a901e643f9a3e"
+}
