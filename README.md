@@ -4,7 +4,7 @@ Python inference code for **ITNet: Joint Image and Tensor-parameter Space Regula
 
 ## Main Files
 
-- `infer.py` saves the denoised images and fitted tensor and the FA, color FA, MD, AD, and RD maps.
+- `infer.py` infers the denoised images, fitted tensor, and the FA, color FA, MD, AD, RD maps.
 - `requirements.txt` lists the GPU inference dependencies.
 - `itnet/networks.pyc` contains the encrypted network architecture.
 
