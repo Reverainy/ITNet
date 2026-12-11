@@ -8,7 +8,7 @@ Python inference code for **ITNet: Joint Image and Tensor-parameter Space Regula
 - `requirements.txt` lists the GPU inference dependencies.
 - `itnet/networks.pyc` contains the encrypted network architecture.
 
-The Human Connectome Project (HCP) [1] example data, checkpoints, and key are supplied separately.
+The Human Connectome Project (HCP) [1] example data, and checkpoints are supplied separately.
 
 - `example.npz` provides the prepared six-direction HCP input.
 - `weights.zip` contains the checkpoints.
