@@ -1,4 +1,29 @@
+# ***************************************************************************************** #
+# This is the project folder for the ITNet paper, including the code, running environment file, and a public Human Connectome Project (HCP) [1] data.
+#
+# More details about the paper could be found by:
+# Haoyu Zhang et al.
+# ITNet: Joint Image and Tensor-parameter Space Network for DTI Denoising
+#
+# Email: Haoyu Zhang (zhanghaoyu@stu.xmu.edu.cn; wangziblake@163.com) CC: Xiaobo Qu (quxiaobo@xmu.edu.cn)
+# Homepage: http://csrc.xmu.edu.cn
+# 
+# Affiliations: Computational Sensing Group (CSG), Departments of Electronic Science, Xiamen University, Xiamen 361005, China
+# All rights are reserved by CSG.
+#
+# The project files are arranged by Haoyu Zhang.
+# Latest update: December 11, 2026.
+# ***************************************************************************************** #
+
+# ***************************************************************************************** #
+# The software is used for testing only, and cannot be used in a commercial way.
+# ***************************************************************************************** #
+
+
 --extra-index-url https://download.pytorch.org/whl/cu117
 numpy==1.26.2
 torch==1.13.0+cu117
 cryptography==41.0.7
+
+
+[1] Van Essen, D.C., Ugurbil, K., et al., 2012. The human connectome project: A data acquisition perspective. Neuroimage 62, 2222–2231.
