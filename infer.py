@@ -16,9 +16,9 @@ Homepage: http://csrc.xmu.edu.cn
 
 Affiliations: Computational Sensing Group (CSG), Departments of Electronic Science, Xiamen University, Xiamen 361005, China
 All rights are reserved by CSG.
+The software is used for testing only, and cannot be used in a commercial way.
 """
 
-"""Run ITNet on a prepared six-direction HCP volume."""
 import argparse
 from pathlib import Path
 from time import perf_counter
