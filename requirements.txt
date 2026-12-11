@@ -24,6 +24,7 @@
 numpy==1.26.2
 torch==1.13.0+cu117
 cryptography==41.0.7
+pillow==11.3.0
 
 
-[1] Van Essen, D.C., Ugurbil, K., et al., 2012. The human connectome project: A data acquisition perspective. Neuroimage 62, 2222–2231.
+# [1] Van Essen, D.C., Ugurbil, K., et al., 2012. The human connectome project: A data acquisition perspective. Neuroimage 62, 2222–2231.
