@@ -16,7 +16,7 @@
 # ***************************************************************************************** #
 
 # ***************************************************************************************** #
-# The software is used for testing only, and cannot be used in a commercial way.
+# All rights are reserved by CSG. The software is used for research. Commercial usage is prohibited.
 # ***************************************************************************************** #
 
 
