@@ -4,16 +4,17 @@ Python inference code for **ITNet: Joint Image and Tensor-parameter Space Networ
 
 ## Main Files
 
-- `infer.py` infers the denoised images, fitted tensor, and the FA, color FA, MD, AD, RD maps.
+- `infer.py` saves the denoised images, fitted tensor, and diffusion maps.
 - `requirements.txt` lists the GPU inference dependencies.
-- `itnet/networks.pyc` contains the encrypted network architecture.
+- `itnet/networks.pyc` is the network module compiled for Python 3.9.
 
-The Human Connectome Project (HCP) [1] example data, and checkpoints are supplied separately.
+The example data contain selected axial slices from the Human Connectome Project (HCP) [1].
 
-- `example.npz` provides the prepared six-direction HCP input.
-- `weights.zip` contains the checkpoints.
+- `data/example_slice1.npz` is the DWI example for Figure 6.
+- `data/example_slice2.npz` is the DWI example for Figures 7-9.
+- Download `weights.zip` from the [GitHub Release](https://github.com/Reverainy/ITNet/releases/tag/main) and extract at `weights/`.
 
-Python environment should be: python=3.9.18, pytorch=1.13.0 (CUDA 11.7).
+Use Python 3.9.18 and PyTorch 1.13.0 (CUDA 11.7). From the repository directory, run:
 
 ## Citation
 If you find this code useful in your research, please cite:
