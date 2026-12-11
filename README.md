@@ -23,7 +23,7 @@ ITNet: Joint Image and Tensor-parameter Space Network for DTI Denoising
 
 
 Corresponding authors:
-E-mail addresses: quxiaobo@xmu.edu.cn (Xiaobo Qu).
+Xiaobo Qu (quxiaobo@xmu.edu.cn).
 
 ## Reference
 [1] Van Essen, D.C., Ugurbil, K., et al., 2012. The human connectome project: A data acquisition perspective. Neuroimage 62, 2222–2231.
