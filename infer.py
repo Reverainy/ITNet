@@ -24,7 +24,7 @@ Place the HCP example data under `data/`.
 - `example_slice1.npz` is the DWI example for Figure 6.
 - `example_slice2.npz` contains the slices for Figures 7, 8, and 9.
   FA uses the first slice and the direction and Color FA maps use the second.
-Download [`weights.zip`](https://github.com/Reverainy/ITNet/releases/download/main/weights.zip) and extract into `weights/`.
+Download [`weights.zip`](https://github.com/Reverainy/ITNet/releases/tag/ITNet_1211/weights.zip) and extract into `weights/`.
 Place `data/` and `weights/` in the same directory as `infer.py`.
 ```text
 ITNet/
