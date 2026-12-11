@@ -12,7 +12,7 @@ The example data contain selected axial slices from the Human Connectome Project
 
 - `data/example_slice1.npz` is the DWI example for Figure 6.
 - `data/example_slice2.npz` is the DWI example for Figures 7-9.
-- Download `weights.zip` from the [GitHub Release](https://github.com/Reverainy/ITNet/releases/tag/main) and extract at `weights/`.
+- Download `weights.zip` from the [[GitHub Release](https://github.com/Reverainy/ITNet/releases/tag/main](https://github.com/Reverainy/ITNet/releases/tag/ITNet_1211)) and extract at `weights/`.
 
 Use Python 3.9.18 and PyTorch 1.13.0 (CUDA 11.7). From the repository directory, run:
 
