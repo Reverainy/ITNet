@@ -18,6 +18,7 @@ Use Python 3.9.18 and PyTorch 1.13.0 (CUDA 11.7). From the repository directory,
 
 ## Citation
 If you find this code useful in your research, please cite:
+
 ITNet: Joint Image and Tensor-parameter Space Network for DTI Denoising
 
 Corresponding authors:
