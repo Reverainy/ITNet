@@ -17,4 +17,4 @@ The example data, checkpoints, and key are supplied separately.
 If you find this code useful in your research, please cite:
 
 Corresponding authors:
-E-mail addresses: quxiaobo@xmu.edu.cn (Xiaobo Qu), haitao880801@126.com (Tao Gong).
+E-mail addresses: quxiaobo@xmu.edu.cn (Xiaobo Qu).
