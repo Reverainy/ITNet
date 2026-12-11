@@ -22,7 +22,7 @@ Example Data and Pretrained Weights
 
 Download the example input and pretrained weights from the [GitHub Release](https://github.com/Reverainy/ITNet/releases/tag/main).
 1. Download [`example.npz`](https://github.com/Reverainy/ITNet/releases/download/main/example.npz) and save it as `data/example.npz`.
-2. Download [`weights.zip`](https://github.com/Reverainy/ITNet/releases/download/main/weights.zip) and extract `image.pth`, `b0.pth`, and `tensor.pth` directly into `weights/`.
+2. Download [`weights.zip`](https://github.com/Reverainy/ITNet/releases/download/main/weights.zip) and extract into `weights/`.
 Place `data/` and `weights/` in the same directory as `infer.py`.
 ```text
 ITNet/
