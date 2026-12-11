@@ -16,7 +16,26 @@ Homepage: http://csrc.xmu.edu.cn
 
 Affiliations: Computational Sensing Group (CSG), Departments of Electronic Science, Xiamen University, Xiamen 361005, China
 All rights are reserved by CSG. The software is used for research. Commercial usage is prohibited.
+
+
+Example Data and Pretrained Weights
+
+Download the example input and pretrained weights from the [GitHub Release](https://github.com/Reverainy/ITNet/releases/tag/main).
+1. Download [`example.npz`](https://github.com/Reverainy/ITNet/releases/download/main/example.npz) and save it as `data/example.npz`.
+2. Download [`weights.zip`](https://github.com/Reverainy/ITNet/releases/download/main/weights.zip) and extract `image.pth`, `b0.pth`, and `tensor.pth` directly into `weights/`.
+Place `data/` and `weights/` in the same directory as `infer.py`.
+```text
+ITNet/
+├── infer.py
+├── data/
+│   └── example.npz
+└── weights/
+```
+
+From the `ITNet/` directory, run `python infer.py`.
 """
+
+
 
 import argparse
 from pathlib import Path
