@@ -1,3 +1,23 @@
+# -*- coding: utf-8 -*-
+"""
+Inference Code for ITNet: Joint Image and Tensor-parameter Space Network for DTI Denoising
+
+Created on 2026/12/11
+
+@author: Haoyu Zhang
+
+If you want to use this code, please cite following paper:
+
+Haoyu Zhang et al.,
+ITNet: Joint Image and Tensor-parameter Space Network for DTI Denoising
+
+Email: Haoyu Zhang (zhanghaoyu@stu.xmu.edu.cn) CC: Xiaobo Qu (quxiaobo@xmu.edu.cn)
+Homepage: http://csrc.xmu.edu.cn
+
+Affiliations: Computational Sensing Group (CSG), Departments of Electronic Science, Xiamen University, Xiamen 361005, China
+All rights are reserved by CSG.
+"""
+
 """Run ITNet on a prepared six-direction HCP volume."""
 import argparse
 from pathlib import Path
