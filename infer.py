@@ -15,8 +15,7 @@ Email: Haoyu Zhang (zhanghaoyu@stu.xmu.edu.cn) CC: Xiaobo Qu (quxiaobo@xmu.edu.c
 Homepage: http://csrc.xmu.edu.cn
 
 Affiliations: Computational Sensing Group (CSG), Departments of Electronic Science, Xiamen University, Xiamen 361005, China
-All rights are reserved by CSG.
-The software is used for testing only, and cannot be used in a commercial way.
+All rights are reserved by CSG. The software is used for research. Commercial usage is prohibited.
 """
 
 import argparse
