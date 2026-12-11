@@ -13,7 +13,7 @@ The example data, checkpoints, and key are supplied separately.
 - `example.npz` provides the prepared six-direction HCP input.
 - `weights.zip` contains the checkpoints.
 
-Python environment should be: PyTorch 1.13.0 (CUDA 11.7).
+Python environment should be: python=3.9.18, pytorch=1.13.0 (CUDA 11.7).
 
 ## Citation
 If you find this code useful in your research, please cite:
