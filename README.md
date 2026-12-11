@@ -10,7 +10,7 @@ Python inference code for **ITNet: Joint Image and Tensor-parameter Space Regula
 
 The example data, checkpoints, and key are supplied separately.
 
-- `example.npz` provides the prepared six-direction Human Connectome Project (HCP)^[1] input.
+- `example.npz` provides the prepared six-direction Human Connectome Project (HCP) [1] input.
 - `weights.zip` contains the checkpoints.
 
 Python environment should be: python=3.9.18, pytorch=1.13.0 (CUDA 11.7).
